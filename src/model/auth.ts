@@ -2,7 +2,7 @@ import crypto from 'crypto';
 
 import { JwtPayload, TokenData } from './types.js';
 
-import { DAY, SECOND } from '../tools/time.js';
+import { SECOND } from '../tools/time.js';
 import { jwtDecode } from 'jwt-decode';
 import { storageGet, storageSet, STORAGE_KEY_AUTH } from '../tools/storage.js';
 
@@ -30,8 +30,8 @@ export class Auth {
     return this.data.refresh_token;
   }
 
-  get expiry() : number {
-    return this.created + (this.data.expires_in * SECOND) - DAY;
+  get expiry() : number{
+    return this.created + (this.data.expires_in * SECOND * 0.75);
   }
 
   private static digest(encryptionKey: string): Buffer {
