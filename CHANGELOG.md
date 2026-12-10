@@ -2,10 +2,10 @@
 
 All notable changes to homebridge-flume will be documented in this file.
 
-## 3.1.30-beta.0 ()
+## 3.1.30 (2026-12-10)
 
 ### Fixed
-- Support for shorter token expirations (#362) 
+- Support for shorter token expirations ([#362](https://github.com/mpatfield/homebridge-flume/issues/362)) 
 
 ### Notes
 Please consider giving this plugin a ⭐️ on [GitHub](https://github.com/mpatfield/homebridge-flume) if you're finding it useful!
